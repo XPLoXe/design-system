@@ -28,18 +28,12 @@ const defaultApps: AleApp[] = [
     status: 'live',
   },
   {
-    id: 'placeholder-a',
-    name: 'Project A',
-    url: '',
-    icon: 'i-lucide-box',
-    status: 'soon',
-  },
-  {
-    id: 'placeholder-b',
-    name: 'Project B',
-    url: '',
-    icon: 'i-lucide-box',
-    status: 'soon',
+    id: 'multisavings',
+    name: 'Multisavings',
+    url: 'https://multisavings.alebocchicchio.com',
+    icon: 'i-lucide-piggy-bank',
+    description: 'Savings tracking',
+    status: 'live',
   },
 ]
 
